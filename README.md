@@ -10,11 +10,11 @@ An AI-assisted architecture studio for turning ideas into collaborative, editabl
 [![React](https://img.shields.io/badge/React-19-149eca?logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript)](https://www.typescriptlang.org/)
 [![Prisma](https://img.shields.io/badge/Prisma-7-2d3748?logo=prisma)](https://www.prisma.io/)
-[![License](https://img.shields.io/badge/license-add%20your%20license-lightgrey)](#license)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <br />
 
-**[Open the live project](ADD_YOUR_PROJECT_LINK_HERE)** &nbsp; · &nbsp; **[Explore the code](#project-structure)**
+**[Open the live project](https://archy-ai-seven.vercel.app)** &nbsp; | &nbsp; **[Explore the code](#project-structure)**
 
 </div>
 
@@ -24,7 +24,7 @@ An AI-assisted architecture studio for turning ideas into collaborative, editabl
 
 Architecture work often starts in a conversation and ends scattered across sketches, diagrams, and docs. **Archy AI** brings those steps into one workspace: describe a system, let AI draft its architecture on a visual canvas, refine the design with your team, and generate a Markdown specification from the diagram.
 
-> **Prompt → architecture canvas → shared design → technical spec**
+> **Prompt -> architecture canvas -> shared design -> technical spec**
 
 ## What it does
 
@@ -37,7 +37,7 @@ Architecture work often starts in a conversation and ends scattered across sketc
 
 ## How to use it
 
-1. Open the [live project](ADD_YOUR_PROJECT_LINK_HERE) or run Archy locally (see [Setup](#run-locally)).
+1. Open the [live project](https://archy-ai-seven.vercel.app) or run Archy locally (see [Setup](#run-locally)).
 2. Sign in or create an account.
 3. Create a project from the editor and open its canvas.
 4. Describe the architecture you want in the AI panel. Review the generated components and connections, then adjust the canvas to fit your design.
@@ -93,9 +93,9 @@ The canvas is the source of truth for generated documentation. The spec worker r
 
 ### Install
 
+Clone this repository from GitHub, open its folder in a terminal, and install dependencies:
+
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd archy
 npm install
 ```
 
@@ -162,13 +162,11 @@ types/                Canvas, design, and specification types
 
 ## Project link
 
-Add your deployed URL here when it is ready:
-
-**Live demo:** [archy-ai-seven.vercel.app](archy-ai-seven.vercel.app)
+**Live demo:** [archy-ai-seven.vercel.app](https://archy-ai-seven.vercel.app)
 
 ## License
 
-Add the license you chose for this project and link its file here. Until then, no license is specified.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
